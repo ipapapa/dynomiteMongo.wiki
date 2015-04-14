@@ -7,5 +7,5 @@
 * [Getting Started](Getting+Started)
   * [Setup and Installation](Getting+Started#setup-and-installation) 
   * [[Configuration]] 
-* [[Dynomite with Mongo]]
+* [[Dynomite with MongoDB]]
 * [[FAQ]]   
